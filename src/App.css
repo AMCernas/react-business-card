@@ -1,0 +1,106 @@
+body{
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 2rem;
+  background-color: #23252C;
+}
+
+#root {
+  max-width: 340px;
+  margin: 0 auto;
+  background-color: #1A1B21;
+}
+
+header{
+ width: 100%;
+}
+
+img{
+  width: 100%;
+  border-radius: 10px 10px 0px 0px;
+}
+
+h1{
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+h2{
+  color: #F3BF99;
+  text-align: center;
+  font-size: 0.90rem;
+  margin-top: -10px;
+  font-weight: normal;
+}
+
+small{
+  color: white;
+  text-align: center;
+  display: block;
+  font-size: 0.70rem;
+  margin-top: -5px;
+}
+
+.btnContainer{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btnEmail, .btnLinkedin{
+  padding: 10px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.80rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btnEmail{
+  background-color: white;
+  color: black;
+}
+
+.btnLinkedin{
+  background-color: #5093E2;
+  color: white;
+}
+
+.icon{
+  width: 15px;
+  height: 15px;
+  display: block;
+
+}
+
+.about, .interests{
+  width: 75%;
+  margin: 30px auto;
+}
+
+h3{
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 0px;}
+
+footer{
+  background-color: #16161A;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.footerIcon{
+  color: white;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
